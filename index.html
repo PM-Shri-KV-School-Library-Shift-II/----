@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta name="google-site-verification" content="gZJdq22AXV-UlHmxhnXghX5RxaLgUjWfvhL39dxYnHI" />
@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B">
-  <link rel="stylesheet" href="assets/css/style.min.css">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=20261231-resource-cards">
   <link rel="icon" type="image/png" href="LOGO/KV-LOGO.png">
 </head>
 <body>
@@ -68,155 +68,224 @@
     <h2 class="typing-effect" data-text="Explore the Library">Explore the Library</h2>
     <p>A comprehensive gateway to curated academic resources and global digital archives designed to empower every learner.</p>
   </div>
+  <input class="explore-filter-input" type="radio" name="explore-filter" id="explore-filter-all" checked>
+  <input class="explore-filter-input" type="radio" name="explore-filter" id="explore-filter-study">
+  <input class="explore-filter-input" type="radio" name="explore-filter" id="explore-filter-digital">
+  <input class="explore-filter-input" type="radio" name="explore-filter" id="explore-filter-activities">
+  <input class="explore-filter-input" type="radio" name="explore-filter" id="explore-filter-collections">
+  <div class="explore-filter-bar" role="group" aria-label="Filter library resources">
+    <label for="explore-filter-all">All resources <span>23</span></label>
+    <label for="explore-filter-study">Study &amp; learning <span>7</span></label>
+    <label for="explore-filter-digital">Digital &amp; news <span>6</span></label>
+    <label for="explore-filter-activities">Activities <span>9</span></label>
+    <label for="explore-filter-collections">Collections &amp; help <span>11</span></label>
+  </div>
+  <p class="explore-filter-hint">Choose a focus to find the right resource faster.</p>
   <div class="glass-cards-grid stack-reveal">
-
-    <a href="sub-websites/websites.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
-      <h3>Websites</h3>
+    <article class="glass-card resource-card theme-blue" data-category="digital">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-globe" aria-hidden="true"></i></div><span class="resource-badge">Official links</span></div>
+      <h3><a href="sub-websites/websites.html">Websites</a></h3>
       <p>Quick access to essential official portals including NCERT and CBSE for the latest curriculum updates and educational guidelines.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="https://ncert.nic.in/" target="_blank" rel="noopener noreferrer">NCERT <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="resource-pill" href="https://www.cbse.gov.in/" target="_blank" rel="noopener noreferrer">CBSE <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Official curriculum and board updates</li><li>Trusted education portals for students and teachers</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/websites.html">Explore websites <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/study-materials.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
-      <h3>Study Materials</h3>
+    <article class="glass-card resource-card theme-indigo" data-category="study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div><span class="resource-badge">Study support</span></div>
+      <h3><a href="sub-websites/study-materials.html">Study Materials</a></h3>
       <p>A robust collection of KV-specific study content, sample question papers, and official NCERT e-books to support your exam preparation.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/study-materials.html">Study resources</a><a class="resource-pill" href="sub-websites/support-material.html">Board support</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>NCERT e-books and subject resources</li><li>Sample papers and revision material</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/study-materials.html">Browse study materials <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/digital-libraries.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-digital-tachograph" aria-hidden="true"></i></div>
-      <h3>Digital Libraries</h3>
+    <article class="glass-card resource-card theme-teal" data-category="digital collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-digital-tachograph" aria-hidden="true"></i></div><span class="resource-badge">Read online</span></div>
+      <h3><a href="sub-websites/digital-libraries.html">Digital Libraries</a></h3>
       <p>Explore millions of open-access e-journals, the National Digital Library (NDL), Google Books, and the vast Internet Archive collection.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/digital-libraries.html">Open libraries</a><a class="resource-pill" href="sub-websites/resources-books.html">Books &amp; journals</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Open-access books and e-journals</li><li>National and international digital collections</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/digital-libraries.html">Discover digital libraries <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/career-cards.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
-      <h3>Career Cards</h3>
+    <article class="glass-card resource-card theme-amber" data-category="study collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div><span class="resource-badge">Plan ahead</span></div>
+      <h3><a href="sub-websites/career-cards.html">Career Cards</a></h3>
       <p>Navigate your future with expert guidance, scholarship information, and diverse vocational pathways available after completing Class 12th.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/career-cards.html">Career guidance</a><a class="resource-pill" href="sub-websites/study-materials.html">Study planning</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Career pathways and vocational choices</li><li>Guidance and scholarship information</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/career-cards.html">Explore career options <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/educational-portals.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-school" aria-hidden="true"></i></div>
-      <h3>Educational Portals</h3>
+    <article class="glass-card resource-card theme-violet" data-category="digital study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-school" aria-hidden="true"></i></div><span class="resource-badge">Learn anywhere</span></div>
+      <h3><a href="sub-websites/educational-portals.html">Educational Portals</a></h3>
       <p>Leverage innovative government learning initiatives like Diksha, Swayam, ePathshala, and StoryWeaver for interactive self-paced learning.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/educational-portals.html">Learning portals</a><a class="resource-pill" href="sub-websites/websites.html">Official websites</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Digital learning platforms and e-books</li><li>Curated resources for independent learning</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/educational-portals.html">Explore learning portals <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/support-material.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-file-alt" aria-hidden="true"></i></div>
-      <h3>Support Material 2025-26</h3>
+    <article class="glass-card resource-card theme-cyan" data-category="digital collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-tower-broadcast" aria-hidden="true"></i></div><span class="resource-badge">Reading desk</span></div>
+      <h3><a href="sub-websites/newsroom.html">Newsroom &amp; Current Affairs</a></h3>
+      <p>Explore a curated news desk with national reporting, independent explainers, and trusted global coverage.</p>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/newsroom.html">Newsroom</a><a class="resource-pill" href="sub-websites/educational-portals.html">News sources</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>National journalism and policy explainers</li><li>Independent perspectives and global reporting</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/newsroom.html">Visit the news desk <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
+
+    <article class="glass-card resource-card theme-rose" data-category="study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-file-alt" aria-hidden="true"></i></div><span class="resource-badge">Classes IX–XII</span></div>
+      <h3><a href="sub-websites/support-material.html">Support Material 2025-26</a></h3>
       <p>Specialized resources and comprehensive supplementary guides for students of Classes IX-XII to excel in their upcoming board examinations.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/support-material.html">Class support</a><a class="resource-pill" href="sub-websites/study-materials.html">Study materials</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Supplementary learning guides</li><li>Board examination preparation for senior classes</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/support-material.html">View support material <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/quiz.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-puzzle-piece" aria-hidden="true"></i></div>
-      <h3>Online Quiz</h3>
+    <article class="glass-card resource-card theme-orange" data-category="study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-puzzle-piece" aria-hidden="true"></i></div><span class="resource-badge">Test yourself</span></div>
+      <h3><a href="sub-websites/quiz.html">Online Quiz</a></h3>
       <p>Engage in subject-wise interactive assessments designed for all grade levels to reinforce learning and test your conceptual understanding.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/quiz.html">Start a quiz</a><a class="resource-pill" href="sub-websites/study-materials.html">Revise first</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Interactive subject-wise questions</li><li>Self-checks to reinforce understanding</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/quiz.html">Open the quiz portal <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="PDF-Ai/DocuMind%20AI.html" class="glass-card" style="background: linear-gradient(135deg, #e3f2fd, #bbdefb);">
-      <div class="glass-card-icon"><i class="fas fa-robot" aria-hidden="true" style="color:#1565c0"></i></div>
-      <h3>DocuMind AI</h3>
+    <article class="glass-card resource-card theme-blue" data-category="digital study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-robot" aria-hidden="true"></i></div><span class="resource-badge">AI study tool</span></div>
+      <h3><a href="PDF-Ai/DocuMind%20AI.html">DocuMind AI</a></h3>
       <p>Upload any PDF to get instant summaries, exam-ready notes, quizzes, flashcards, mind maps and AI answers — free, private and saved on your device.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="PDF-Ai/DocuMind%20AI.html">Open DocuMind</a><a class="resource-pill" href="sub-websites/study-materials.html">Study resources</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>PDF summaries, notes, and study aids</li><li>On-device saving for your generated materials</li></ul></details>
+      <a class="resource-open-link" href="PDF-Ai/DocuMind%20AI.html">Try DocuMind AI <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/activities-videos.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-video" aria-hidden="true"></i></div>
-      <h3>Activity Videos</h3>
-      <p>Relive the most inspiring moments of our library events, guest lectures, reading sessions, and vibrant school-wide celebrations.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+    <article class="glass-card resource-card feature-media-card" data-category="activities" aria-labelledby="activity-video-card-title">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-video" aria-hidden="true"></i></div><span class="resource-badge">2026 video stories</span></div>
+      <h3 id="activity-video-card-title"><a href="sub-websites/activities-videos.html">Activity Videos</a></h3>
+      <p>Watch storytelling, book talks, and reading activities from our school community.</p>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/activities-videos.html">Watch all videos</a><a class="resource-pill" href="sub-websites/activity-photos.html">View activity photos</a></div>
+      <a class="resource-open-link" href="sub-websites/activities-videos.html">Open video gallery <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/hindi-pustak-pradarshini.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-book" aria-hidden="true"></i></div>
-      <h3>Hindi Pustak Pradarshini</h3>
+    <article class="glass-card resource-card feature-media-card" data-category="activities" aria-labelledby="activity-photo-card-title">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-images" aria-hidden="true"></i></div><span class="resource-badge">Activity moments</span></div>
+      <h3 id="activity-photo-card-title"><a href="sub-websites/activity-photos.html">Activity Photos</a></h3>
+      <p>Browse moments from our 2026 book-gifting, storytelling, and reading activities.</p>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/activity-photos.html">Browse all photos</a><a class="resource-pill" href="sub-websites/activities-videos.html">Watch activity videos</a></div>
+      <a class="resource-open-link" href="sub-websites/activity-photos.html">Open photo gallery <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
+
+    <article class="glass-card resource-card theme-rose" data-category="activities collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-book" aria-hidden="true"></i></div><span class="resource-badge">Hindi literature</span></div>
+      <h3><a href="sub-websites/hindi-pustak-pradarshini.html">Hindi Pustak Pradarshini</a></h3>
       <p>Celebrating the richness of Hindi literature through a curated exhibition of classic and contemporary works during Hindi Pakhwada.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/hindi-pustak-pradarshini.html">Visit exhibition</a><a class="resource-pill" href="sub-websites/hindi-books-exhibition.html">Photo highlights</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Classic and contemporary Hindi literature</li><li>Highlights from Hindi Pakhwada exhibitions</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/hindi-pustak-pradarshini.html">Explore the exhibition <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/hindi-books-exhibition.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-book-reader" aria-hidden="true"></i></div>
-      <h3>Hindi Rajbhasha</h3>
+    <article class="glass-card resource-card theme-amber" data-category="activities collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-book-reader" aria-hidden="true"></i></div><span class="resource-badge">Exhibition gallery</span></div>
+      <h3><a href="sub-websites/hindi-books-exhibition.html">Hindi Rajbhasha</a></h3>
       <p>Hindi Book Exhibition gallery - browse the inauguration, displays, book reviews and reading moments captured during Hindi Pakhwada.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/hindi-books-exhibition.html">View gallery</a><a class="resource-pill" href="sub-websites/hindi-pustak-pradarshini.html">Book exhibition</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Exhibition displays and inauguration</li><li>Student book reviews and reading moments</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/hindi-books-exhibition.html">See the gallery <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/hindi-pakhwada.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-language" aria-hidden="true"></i></div>
-      <h3>Hindi Pakhwada</h3>
+    <article class="glass-card resource-card theme-violet" data-category="activities">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-language" aria-hidden="true"></i></div><span class="resource-badge">Language &amp; culture</span></div>
+      <h3><a href="sub-websites/hindi-pakhwada.html">Hindi Pakhwada</a></h3>
       <p>A dedicated fortnight aimed at promoting the linguistic beauty, cultural significance, and literary heritage of our national language.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/hindi-pakhwada.html">Explore the programme</a><a class="resource-pill" href="sub-websites/hindi-books-exhibition.html">See the gallery</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Hindi language and literature celebrations</li><li>Activities that recognize linguistic heritage</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/hindi-pakhwada.html">Discover Hindi Pakhwada <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/book-exhibition.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-book-open" aria-hidden="true"></i></div>
-      <h3>Book Exhibition</h3>
+    <article class="glass-card resource-card theme-teal" data-category="activities collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-book-open" aria-hidden="true"></i></div><span class="resource-badge">Book festival</span></div>
+      <h3><a href="sub-websites/book-exhibition.html">Book Exhibition</a></h3>
       <p>Highlights from our student visits to the Gomti Pustak Mahotsav, exploring the vibrant world of publishing and author interactions.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/book-exhibition.html">Festival highlights</a><a class="resource-pill" href="sub-websites/resources-books.html">Browse books</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Student visits to Gomti Pustak Mahotsav</li><li>Book discovery and author interactions</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/book-exhibition.html">View exhibition highlights <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/reading-week.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-newspaper" aria-hidden="true"></i></div>
-      <h3>Reading Promotion Week</h3>
+    <article class="glass-card resource-card theme-blue" data-category="activities">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-newspaper" aria-hidden="true"></i></div><span class="resource-badge">Reading initiative</span></div>
+      <h3><a href="sub-websites/reading-week.html">Reading Promotion Week</a></h3>
       <p>A dedicated initiative to ignite a passion for reading through creative workshops, ceremonies, and recognition of student achievements.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/reading-week.html">Explore activities</a><a class="resource-pill" href="sub-websites/activity-photos.html">Photo gallery</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Creative reading workshops and ceremonies</li><li>Student achievements and reading milestones</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/reading-week.html">Celebrate reading <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/digital-book-review.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div>
-      <h3>Digital Book Review</h3>
+    <article class="glass-card resource-card theme-indigo" data-category="activities collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></div><span class="resource-badge">Student voices</span></div>
+      <h3><a href="sub-websites/digital-book-review.html">Digital Book Review</a></h3>
       <p>Showcasing critical analysis and creative perspectives of our students as they review and present their favorite literary works.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/digital-book-review.html">Read reviews</a><a class="resource-pill" href="sub-websites/resources-books.html">Find a book</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Student perspectives on favorite books</li><li>Creative presentations and literary analysis</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/digital-book-review.html">Explore book reviews <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/world-book-day.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-calendar-day" aria-hidden="true"></i></div>
-      <h3>World Book Day</h3>
+    <article class="glass-card resource-card theme-orange" data-category="activities">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-calendar-day" aria-hidden="true"></i></div><span class="resource-badge">Global celebration</span></div>
+      <h3><a href="sub-websites/world-book-day.html">World Book Day</a></h3>
       <p>Honoring the global impact of literature and advocating for the protection of intellectual property rights during our annual celebrations.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/world-book-day.html">View celebration</a><a class="resource-pill" href="sub-websites/activities-videos.html">Watch activities</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Celebrations of books, authors, and reading</li><li>Learning about copyright and creative work</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/world-book-day.html">Explore World Book Day <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/multimedia.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-photo-video" aria-hidden="true"></i></div>
-      <h3>Multimedia</h3>
+    <article class="glass-card resource-card theme-cyan" data-category="digital collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-photo-video" aria-hidden="true"></i></div><span class="resource-badge">Listen &amp; watch</span></div>
+      <h3><a href="sub-websites/multimedia.html">Multimedia</a></h3>
       <p>Broaden your horizons with a diverse collection of high-quality audiobooks, educational documentaries, and immersive language learning tools.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/multimedia.html">Explore multimedia</a><a class="resource-pill" href="sub-websites/digital-libraries.html">Read online</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Audiobooks and educational documentaries</li><li>Audio-visual tools for language learning</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/multimedia.html">Discover multimedia <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/biography.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></div>
-      <h3>Biographies</h3>
+    <article class="glass-card resource-card theme-violet" data-category="collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></div><span class="resource-badge">Lives &amp; ideas</span></div>
+      <h3><a href="sub-websites/biography.html">Biographies</a></h3>
       <p>Discover the fascinating life stories, enduring legacies, and profound inspirations of the world's most influential authors and literary figures.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/biography.html">Meet the authors</a><a class="resource-pill" href="sub-websites/resources-books.html">Explore books</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Life stories of authors and literary figures</li><li>Ideas and experiences that shaped their work</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/biography.html">Discover biographies <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/resources-books.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
-      <h3>Books &amp; Journals</h3>
+    <article class="glass-card resource-card theme-amber" data-category="collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div><span class="resource-badge">Library catalogue</span></div>
+      <h3><a href="sub-websites/resources-books.html">Books &amp; Journals</a></h3>
       <p>A meticulously organized collection of physical books and academic journals spanning science, literature, mathematics, and beyond.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/resources-books.html">Browse collection</a><a class="resource-pill" href="sub-websites/digital-libraries.html">Digital libraries</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>Books and journals across core subjects</li><li>Fiction, reference, and academic reading</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/resources-books.html">Browse library resources <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="Email%20Contact/Email.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
-      <h3>Contact Library</h3>
+    <article class="glass-card resource-card theme-rose" data-category="collections">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div><span class="resource-badge">We’re here to help</span></div>
+      <h3><a href="Email%20Contact/Email.html">Contact Library</a></h3>
       <p>We are here to help you navigate our resources. Reach out for research assistance, book requests, or general library feedback.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
+      <div class="resource-pills"><a class="resource-pill" href="Email%20Contact/Email.html">Contact the library</a><a class="resource-pill" href="sub-websites/resources-books.html">Browse resources</a></div>
+      <details class="resource-details"><summary>How we can help</summary><ul><li>Research and resource-finding assistance</li><li>Book requests and library feedback</li></ul></details>
+      <a class="resource-open-link" href="Email%20Contact/Email.html">Get in touch <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
 
-    <a href="sub-websites/ncf-splitup.html" class="glass-card">
-      <div class="glass-card-icon"><i class="fas fa-clipboard-list" aria-hidden="true"></i></div>
-      <h3>NCF &amp; Split Up</h3>
+    <article class="glass-card resource-card theme-teal" data-category="study">
+      <div class="resource-card-top"><div class="glass-card-icon"><i class="fas fa-clipboard-list" aria-hidden="true"></i></div><span class="resource-badge">Teaching &amp; planning</span></div>
+      <h3><a href="sub-websites/ncf-splitup.html">NCF &amp; Split Up</a></h3>
       <p>Official pedagogical frameworks and structured monthly syllabus distributions for effective academic planning and teacher guidance.</p>
-      <span class="card-arrow"><i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-
+      <div class="resource-pills"><a class="resource-pill" href="sub-websites/ncf-splitup.html">Open frameworks</a><a class="resource-pill" href="sub-websites/support-material.html">Teaching support</a></div>
+      <details class="resource-details"><summary>What you’ll find</summary><ul><li>National Curriculum Framework guidance</li><li>Monthly syllabus planning and distribution</li></ul></details>
+      <a class="resource-open-link" href="sub-websites/ncf-splitup.html">View NCF &amp; syllabus plans <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </article>
   </div>
 </section>
 
@@ -402,7 +471,8 @@
   </div>
 </div>
 
-<script src="assets/js/modal.js" defer></script>
-<script src="assets/js/bundle.min.js" defer></script>
+<script src="assets/js/modal.js?v=20261231-resource-cards" defer></script>
+<script src="assets/js/activity-previews.js?v=20261231-resource-cards" defer></script>
+<script src="assets/js/bundle.min.js?v=20261231-resource-cards" defer></script>
 </body>
 </html>

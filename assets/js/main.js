@@ -1,6 +1,165 @@
 (function () {
   'use strict';
 
+  function initAutomaticMediaCards() {
+    var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var photoCards = Array.prototype.slice.call(document.querySelectorAll('.sub-card'));
+    var videoCards = Array.prototype.slice.call(document.querySelectorAll('.video-item'));
+
+    photoCards.forEach(function (card, cardIndex) {
+      var image = card.querySelector('.sub-card-image-wrap img');
+      var grid = card.closest('.sub-grid');
+      if (!image || !grid) return;
+
+      var images = Array.prototype.slice.call(grid.querySelectorAll('.sub-card .sub-card-image-wrap img'));
+      var uniqueImages = images.filter(function (item, index) {
+        return item.src && images.findIndex(function (candidate) { return candidate.src === item.src; }) === index;
+      });
+      if (uniqueImages.length < 2) return;
+
+      var sourceIndex = uniqueImages.indexOf(image);
+      var timer = null;
+      var inView = false;
+
+      function showNext() {
+        sourceIndex = (sourceIndex + 1) % uniqueImages.length;
+        var next = uniqueImages[sourceIndex];
+        image.src = next.src;
+        image.alt = next.alt || image.alt;
+        card.classList.remove('media-swap');
+        void image.offsetWidth;
+        card.classList.add('media-swap');
+      }
+
+      function schedule() {
+        window.clearTimeout(timer);
+        if (!inView || motionQuery.matches) return;
+        timer = window.setTimeout(function () {
+          showNext();
+          schedule();
+        }, 5200 + ((cardIndex % 3) * 700));
+      }
+
+      card.classList.add('automatic-media-card');
+      var initialRect = card.getBoundingClientRect();
+      inView = initialRect.top < window.innerHeight && initialRect.bottom > 0;
+      schedule();
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          inView = entries.some(function (entry) { return entry.isIntersecting; });
+          schedule();
+        }, { threshold: 0.25 });
+        observer.observe(card);
+      } else {
+        inView = true;
+        schedule();
+      }
+      document.addEventListener('visibilitychange', schedule);
+      motionQuery.addEventListener('change', schedule);
+    });
+
+    videoCards.forEach(function (card, cardIndex) {
+      var video = card.querySelector('.video-container video');
+      var grid = card.closest('.video-grid');
+      if (!video || !grid) return;
+
+      video.removeAttribute('controls');
+      video.muted = true;
+      video.loop = false;
+      video.playsInline = true;
+      video.setAttribute('playsinline', '');
+
+      var sources = Array.prototype.slice.call(grid.querySelectorAll('.video-item .video-container video'));
+      var uniqueSources = sources.filter(function (item, index) {
+        var source = item.querySelector('source');
+        return source && source.src && sources.findIndex(function (candidate) {
+          var candidateSource = candidate.querySelector('source');
+          return candidateSource && candidateSource.src === source.src;
+        }) === index;
+      });
+      if (uniqueSources.length < 2) return;
+
+      var sourceIndex = uniqueSources.indexOf(video);
+      var inView = false;
+      var timer = null;
+      var startTimer = null;
+
+      function loadNext() {
+        sourceIndex = (sourceIndex + 1) % uniqueSources.length;
+        var source = uniqueSources[sourceIndex].querySelector('source');
+        var activeSource = video.querySelector('source');
+        if (!source || !activeSource) return;
+        activeSource.src = source.src;
+        activeSource.type = source.type;
+        video.load();
+      }
+
+      function playInView() {
+        if (!inView || motionQuery.matches) {
+          video.pause();
+          return;
+        }
+        window.clearTimeout(startTimer);
+        startTimer = window.setTimeout(function () {
+          if (inView && !motionQuery.matches) {
+            video.play().catch(function () {});
+          }
+        }, 1400);
+      }
+
+      function schedule() {
+        window.clearTimeout(timer);
+        if (!inView || motionQuery.matches) {
+          video.pause();
+          return;
+        }
+        timer = window.setTimeout(function () {
+          loadNext();
+          playInView();
+          schedule();
+        }, 12000 + ((cardIndex % 4) * 450));
+      }
+
+      card.classList.add('automatic-media-card');
+      var initialRect = card.getBoundingClientRect();
+      inView = initialRect.top < window.innerHeight && initialRect.bottom > 0;
+      playInView();
+      schedule();
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          inView = entries.some(function (entry) { return entry.isIntersecting; });
+          window.clearTimeout(startTimer);
+          playInView();
+          schedule();
+        }, { threshold: 0.35 });
+        observer.observe(card);
+      } else {
+        inView = true;
+        playInView();
+        schedule();
+      }
+      video.addEventListener('ended', function () {
+        loadNext();
+        playInView();
+        schedule();
+      });
+      document.addEventListener('visibilitychange', function () {
+        playInView();
+        schedule();
+      });
+      motionQuery.addEventListener('change', function () {
+        playInView();
+        schedule();
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAutomaticMediaCards);
+  } else {
+    initAutomaticMediaCards();
+  }
+
   // ─── Performance Mode Detection ───
   (function () {
     var isLowEnd = /Android 4\.|Android 5\.|iPhone OS 9|iPhone OS 10/i.test(navigator.userAgent);
