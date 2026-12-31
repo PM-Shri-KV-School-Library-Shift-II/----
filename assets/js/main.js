@@ -63,7 +63,6 @@
       var grid = card.closest('.video-grid');
       if (!video || !grid) return;
 
-      video.removeAttribute('controls');
       video.muted = true;
       video.loop = false;
       video.playsInline = true;
@@ -83,6 +82,7 @@
       var inView = false;
       var timer = null;
       var startTimer = null;
+      var manualMode = false;
 
       function loadNext() {
         sourceIndex = (sourceIndex + 1) % uniqueSources.length;
@@ -95,7 +95,7 @@
       }
 
       function playInView() {
-        if (!inView || motionQuery.matches) {
+        if (manualMode || !inView || motionQuery.matches) {
           video.pause();
           return;
         }
@@ -109,7 +109,7 @@
 
       function schedule() {
         window.clearTimeout(timer);
-        if (!inView || motionQuery.matches) {
+        if (manualMode || !inView || motionQuery.matches) {
           video.pause();
           return;
         }
@@ -138,7 +138,18 @@
         playInView();
         schedule();
       }
+      video.addEventListener('pointerdown', function () {
+        manualMode = true;
+        window.clearTimeout(timer);
+        window.clearTimeout(startTimer);
+      });
+      video.addEventListener('keydown', function () {
+        manualMode = true;
+        window.clearTimeout(timer);
+        window.clearTimeout(startTimer);
+      });
       video.addEventListener('ended', function () {
+        if (manualMode) return;
         loadNext();
         playInView();
         schedule();

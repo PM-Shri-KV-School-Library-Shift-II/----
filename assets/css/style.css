@@ -1630,18 +1630,6 @@ footer {
   to { opacity: 1; transform: scale(1); }
 }
 
-.automatic-media-card .video-container video {
-  pointer-events: none;
-}
-
-.automatic-media-card .video-container video::-webkit-media-controls {
-  display: none !important;
-}
-
-.automatic-media-card .video-container video::-webkit-media-controls-enclosure {
-  display: none !important;
-}
-
 .video-container .video-loader {
   display: none !important;
 }
